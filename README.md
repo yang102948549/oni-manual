@@ -2,7 +2,7 @@
 
 Oni 감독(시험감독 자동 배정 프로그램) 구매자용 단계별 사용 설명서입니다. 단계마다 직접 눌러 볼 수 있는 연습 화면이 들어 있습니다.
 
-- 페이지: https://yang102948549.github.io/oni-manual/
+- 페이지: https://onischool.net/oni-proctor/download (GitHub Pages: https://yang102948549.github.io/oni-manual/)
 - 배포: `main` 브랜치 루트의 `index.html`을 GitHub Pages가 그대로 게시합니다.
 
 ## 고치고 다시 배포하기
